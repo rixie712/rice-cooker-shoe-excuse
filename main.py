@@ -33,5 +33,10 @@ def deliver() -> None:
     print(text)
 
 
+def excuse_length() -> int:
+    """Report how much of the gate the steamed shoe actually uses."""
+    return len(checked_excuse())
+
+
 if __name__ == "__main__":
     deliver()
