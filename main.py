@@ -1,8 +1,10 @@
 import os
 
-# First draft of the line.
+# Second pass: tightening the wording.
 LINE = (
-    "Sorry I'm late, my shoe was hidden in the rice cooker."
+    "Sorry I'm late, my neighbor's toddler hid my left shoe in the "
+    "rice cooker, and I only found it when breakfast started "
+    "smelling like socks."
 )
 
 
